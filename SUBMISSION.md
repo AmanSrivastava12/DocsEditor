@@ -1,7 +1,7 @@
 # Submission
 
-**Live app:** TODO: add the deployment URL
-**Walkthrough video:** TODO: add the link here and in `VIDEO_URL.txt`
+**Live app:** https://docs-editor-ajaia.vercel.app/
+**Walkthrough video:** https://www.loom.com/share/7c69a19bbf144fa4b95eb40c0ebe7d79, https://www.loom.com/share/73fc415bd3d747438228d2c1825eb518
 
 ## Try it in two minutes
 
@@ -16,15 +16,15 @@
 
 ## What is included
 
-| Item | Location |
-| --- | --- |
-| Source code | `src/` |
-| Automated tests | `tests/`, `e2e/` |
-| Setup and run instructions | `README.md` |
-| Architecture note | `docs/ARCHITECTURE.md` |
-| AI workflow note | `docs/AI_WORKFLOW.md` |
-| Screenshots | `docs/screenshots/` |
-| Walkthrough video link | `VIDEO_URL.txt` |
+| Item                       | Location               |
+| -------------------------- | ---------------------- |
+| Source code                | `src/`                 |
+| Automated tests            | `tests/`, `e2e/`       |
+| Setup and run instructions | `README.md`            |
+| Architecture note          | `docs/ARCHITECTURE.md` |
+| AI workflow note           | `docs/AI_WORKFLOW.md`  |
+| Screenshots                | `docs/screenshots/`    |
+| Walkthrough video link     | `VIDEO_URL.txt`        |
 
 ## Working
 
